@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tap Feedback Migrator"
+  short_description: "自动识别项目技术栈并迁移统一点击反馈"
+  default_prompt: "Use $tap-feedback-migrator to add unified tap feedback to safe clickable areas in this project."
